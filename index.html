@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirect</title>
+</head>
+
+<body>
+
+<script>
+
+const BASE = "https://script.google.com/macros/s/AKfycbzIatmRutC43cEhM67Yu7o5AjIwYJLclTRMX46GgK4w_c6kcUhqFNdbh_8uXJ9tX6ZI/exec";
+
+const url = new URL(window.location.href);
+
+const site = url.searchParams.get("site") || "";
+const op   = url.searchParams.get("op")   || "";
+
+const target = BASE + "?site=" + site + "&op=" + op;
+
+window.location.replace(target);
+
+</script>
+
+Reindirizzamento...
+
+</body>
+</html>
